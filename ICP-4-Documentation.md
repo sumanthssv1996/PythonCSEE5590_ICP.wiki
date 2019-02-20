@@ -19,6 +19,8 @@ iv) Find the accuracy using the score method.
 
 **OUTPUT:**
 
+![](https://github.com/sumanthssv1996/PythonCSEE5590_ICP/blob/master/icp4/1.png?raw=true)
+
 2) **Aim:** Apply Support Vector machine to the same iris dataset and see the accuracy.
 
 **procedure:** 
@@ -31,6 +33,8 @@ iii) we see that the accuracy of linearsvc is more than naive bayes because naiv
 
 **OUTPUT :** 
 
+![](https://github.com/sumanthssv1996/PythonCSEE5590_ICP/blob/master/icp4/2.png?raw=true)
+
 3) **Aim :** Apply Support vector machine with rbf as kernel and find the accuracy.
 
 **procedure:**
@@ -40,3 +44,5 @@ i) use svm.svc method with kernel= 'rbf' '
 ii) We see that the accuracy is more than the linear svc. This classifier classifies the data non linearly.
 
 **OUTPUT:**
+
+![](https://github.com/sumanthssv1996/PythonCSEE5590_ICP/blob/master/icp4/3.png?raw=true)
